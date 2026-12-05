@@ -3,6 +3,11 @@
 [Project page](https://morisdang.github.io/RecallPose/) · [Code (RecallPose)](https://github.com/morisdang/RecallPose)
 
 <p align="center">
+  <img src="assets/xroom_focus_a09.gif" alt="One XRoom recording, a left front lunge of participant S01, shown as a depth image, the Wi-Fi CSI amplitude and the 3D reference pose" width="900">
+  <br><em>One XRoom recording (S01, A09 left front lunge): depth image, CSI amplitude of the first receive antenna, and the 3D reference pose in camera coordinates.</em>
+</p>
+
+<p align="center">
   <img src="assets/xroom_actions.gif" alt="Grid of nine XRoom actions of participant S01, each shown as a depth image, the Wi-Fi CSI amplitude and the 3D reference pose" width="960">
   <br><em>Nine XRoom actions of participant S01: depth image, CSI amplitude of the first receive antenna, and the 3D reference pose in camera coordinates (first 12 s of each recording).</em>
 </p>
