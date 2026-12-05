@@ -1,5 +1,12 @@
 # XRoom: Wi-Fi CSI and 3D Pose Dataset
 
+[Project page](https://morisdang.github.io/RecallPose/) · [Code (RecallPose)](https://github.com/morisdang/RecallPose)
+
+<p align="center">
+  <img src="assets/xroom_s01_a12.gif" alt="Wi-Fi CSI amplitude and the synchronized 3D reference pose of one XRoom squat recording" width="640">
+  <br><em>One XRoom recording (S01, A12 squat): CSI amplitude of the first receive antenna and the synchronized 3D reference pose.</em>
+</p>
+
 **Download:** https://huggingface.co/datasets/damnguyenquynhhoa/XRoom
 
 The data are hosted on Hugging Face as three archives, one per participant (about 430 MB each, 1.3 GB total). Unzip all three into one folder named `XRoom/`:
@@ -14,6 +21,11 @@ XRoom is a Wi-Fi channel state information (CSI) and 3D human pose dataset recor
 XRoom is the self-collected target dataset of the paper *RecallPose: Label-Free Wi-Fi 3D Pose Adaptation via Action-Guided CSI–Pose Retrieval*.
 
 ## Collection setup
+
+<p align="center">
+  <img src="assets/setup.png" alt="XRoom collection room with the transmitter, the receiver with the reference camera, and the device placement" width="900">
+  <br><em>(a) Collection room with the subject position; (b) Netgear WNDR4300 transmitter; (c) TP-Link TL-WDR4300 receiver with the Intel RealSense D435i reference camera; (d) device placement.</em>
+</p>
 
 | Item | Value |
 |---|---|
@@ -81,6 +93,11 @@ Float32 array of shape (frames, 17, 3) in metres, in the color-camera frame (x r
 ```
 
 ## Actions
+
+<p align="center">
+  <img src="assets/actions.png" alt="One 3D reference pose of participant S01 for each of the 27 actions" width="900">
+  <br><em>One 3D reference pose of S01 per action (the frame farthest from the recording's median pose).</em>
+</p>
 
 | ID | Action | ID | Action | ID | Action |
 |---|---|---|---|---|---|
