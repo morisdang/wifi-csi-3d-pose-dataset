@@ -3,8 +3,8 @@
 [Project page](https://morisdang.github.io/RecallPose/) · [Code (RecallPose)](https://github.com/morisdang/RecallPose)
 
 <p align="center">
-  <img src="assets/xroom_s01_a12.gif" alt="Wi-Fi CSI amplitude and the synchronized 3D reference pose of one XRoom squat recording" width="640">
-  <br><em>One XRoom recording (S01, A12 squat): CSI amplitude of the first receive antenna and the synchronized 3D reference pose.</em>
+  <img src="assets/xroom_actions.gif" alt="Grid of 27 animated 3D reference poses, one per XRoom action, from participant S01" width="960">
+  <br><em>The 27 actions of XRoom: 3D reference poses of participant S01, first 15 s of each recording.</em>
 </p>
 
 **Download:** https://huggingface.co/datasets/damnguyenquynhhoa/XRoom
